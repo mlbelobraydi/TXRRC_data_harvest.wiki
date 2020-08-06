@@ -10,6 +10,6 @@ _Note: The online research queries are intended for use by individuals needing s
 https://www.rrc.texas.gov/about-us/resource-center/research/data-sets-available-for-download/
 
 ### Files of interest:
-Full Wellbore (EBCDIC Format): ftp://ftpe.rrc.texas.gov/shfwba (manual: https://www.rrc.texas.gov/media/41906/wba091_well-bore-database.pdf)
+Full Wellbore (EBCDIC Format): ftp://ftpe.rrc.texas.gov/shfwba <br>(manual: https://www.rrc.texas.gov/media/41906/wba091_well-bore-database.pdf)
 
 ...More to be added from the download section...
